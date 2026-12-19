@@ -24,7 +24,7 @@ function App() {
       ],
     },
     { path: "SignIn", element: <SignIn /> },
-  ]);
+  ], { basename: import.meta.env.BASE_URL });
 
   return (
     <>
