@@ -2,16 +2,16 @@
   "name": "dashboard",
   "private": true,
   "version": "0.0.0",
-  "homepage": "https://github.com/ShahdElgendy16/Dashboard.git",
+  "homepage": "https://shahdelgendy16.github.io/Dashboard/",
   "type": "module",
-"scripts": {
-  "dev": "vite",
-  "build": "vite build",
-  "predeploy": "npm run build",
-  "deploy": "gh-pages -d dist",
-  "lint": "eslint .",
-  "preview": "vite preview"
-},
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist",
+    "lint": "eslint .",
+    "preview": "vite preview"
+  },
   "dependencies": {
     "@emotion/react": "^11.14.0",
     "@emotion/styled": "^11.14.0",
