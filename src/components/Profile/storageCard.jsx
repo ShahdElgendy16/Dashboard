@@ -1,5 +1,5 @@
 import React from "react";
-import "./StorageCard.css";
+import "./storageCard.css";
 import { FiMoreVertical } from "react-icons/fi";
 
 function StorageCard() {
