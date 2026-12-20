@@ -1,7 +1,8 @@
 # Admin Dashboard
 
-A React admin dashboard built with Vite and Material UI, featuring charts,
-data tables, a calendar, and theme switching.
+A React admin dashboard built with Vite and Material UI, featuring charts, data tables, a calendar, and theme switching.
+
+**Live Demo:** https://shahdelgendy16.github.io/Dashboard/
 
 ## Features
 
